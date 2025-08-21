@@ -1,0 +1,93 @@
+/* CaseCo Blue & White theme */
+:root{
+  --blue:#0b6cff;
+  --blue-100:#e6f0ff;
+  --text:#222;
+  --bg:#f9fafb;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
+}
+a{color:inherit}
+.site-header{
+  background:var(--blue);
+  color:var(--white);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 20px;
+}
+.logo{
+  font-weight:800;
+  font-size:1.25rem;
+  text-decoration:none;
+}
+.nav a{
+  color:var(--white);
+  text-decoration:none;
+  margin-left:14px;
+  padding:6px 10px;
+  border-radius:8px;
+}
+.nav a[aria-current="page"]{background:rgba(255,255,255,.2)}
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background:var(--blue-100);
+}
+.hero h1{font-size:2.5rem;margin:.2em 0}
+.btn{
+  display:inline-block;
+  padding:10px 18px;
+  background:var(--blue);
+  color:var(--white);
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:600;
+}
+.btn[aria-disabled="true"]{opacity:.7; pointer-events:none}
+.page{padding:32px 20px; max-width:1000px; margin:0 auto}
+.product-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+  margin-top:20px;
+}
+.product{
+  background:var(--white);
+  border-radius:16px;
+  padding:16px;
+  box-shadow:0 8px 24px rgba(0,0,0,.06);
+  text-align:center;
+}
+.product img{width:100%; height:auto; border-radius:12px; background:#ddd}
+.price{font-weight:700; margin:.5em 0}
+.contact-form{
+  background:var(--white);
+  padding:16px;
+  border-radius:16px;
+  box-shadow:0 8px 24px rgba(0,0,0,.06);
+  max-width:520px;
+}
+.contact-form input, .contact-form textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #d0d7de;
+  border-radius:8px;
+  margin-bottom:12px;
+  font:inherit;
+}
+.note{opacity:.8; margin-top:10px}
+.site-footer{
+  background:var(--blue);
+  color:var(--white);
+  text-align:center;
+  padding:16px 12px;
+  margin-top:24px;
+}
